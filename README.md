@@ -27,3 +27,4 @@ I am a Data Scientist and AI Researcher based in Indonesia, currently an **Assoc
 ---
 ⭐️ *“The data doesn't lie, but you have to know how to ask the right questions.”*
 <!-- Update-log-1 -->
+<!-- Update-log-11 -->
